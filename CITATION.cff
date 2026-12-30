@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it and link to the page you used on extrulo.com."
+title: "3D printing data: print times, filament and empty spool weights"
+type: dataset
+authors:
+  - name: "Extrulo"
+    website: "https://extrulo.com"
+date-released: "2026-12-30"
+version: "2026.12"
+license: CC-BY-4.0
+url: "https://extrulo.com/data"
+keywords:
+  - 3d-printing
+  - filament
+  - print-time
+  - infill
+  - dataset
