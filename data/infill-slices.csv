@@ -1,0 +1,433 @@
+model,printer,slicer,walls,infill_pattern,infill_percent,filament_g,print_time_s
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,0,10.98,4700
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,5,15.77,5052
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,10,19.66,6131
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,15,23.09,6682
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,20,27.29,7670
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,25,31.34,8748
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,30,35.15,9641
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,40,43.07,11364
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,50,49.99,12527
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,60,58.37,14846
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,80,73.98,18584
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,3dhoneycomb,15,27.67,10472
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,adaptivecubic,15,20.32,6261
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,concentric,15,24.16,7487
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,cubic,15,23.45,7123
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,15,23.0,7584
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,30,34.08,13746
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,hilbertcurve,15,24.06,9490
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,honeycomb,15,26.95,11016
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,15,13.02,5848
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,30,14.09,6810
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,15,23.89,6997
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,100,89.79,22140
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,stars,15,23.39,7020
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,2,triangles,15,23.58,7527
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,3,grid,15,25.29,7197
+block-60x40x30,Creality Ender-3,PrusaSlicer 2.7.2,4,grid,15,27.77,8010
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,0,11.26,1720
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,5,16.17,1836
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,10,19.56,1940
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,15,23.4,2005
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,20,27.47,2269
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,25,31.46,2561
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,30,34.91,2673
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,40,42.71,3318
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,50,50.92,3930
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,60,58.32,4422
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,80,74.12,5566
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,3dhoneycomb,15,24.93,3905
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,adaptivecubic,15,20.53,1940
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,concentric,15,23.91,2096
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,cubic,15,23.62,2091
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,15,23.49,3251
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,30,33.82,6332
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,hilbertcurve,15,24.07,3304
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,honeycomb,15,27.1,3936
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,15,13.1,2104
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,30,14.08,2520
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,15,24.16,2053
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,100,89.45,6540
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,stars,15,23.58,2171
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,triangles,15,23.68,2174
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,3,grid,15,25.9,2155
+block-60x40x30,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,4,grid,15,28.24,2319
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,0,8.59,3769
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,5,10.78,4016
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,10,12.11,4416
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,15,13.42,4775
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,20,15.2,5339
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,25,16.04,5732
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,30,18.13,6247
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,40,20.6,7003
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,50,23.17,7639
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,60,26.05,8444
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,80,31.95,10450
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,3dhoneycomb,15,15.7,6265
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,adaptivecubic,15,12.51,4647
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,concentric,15,14.9,4769
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,cubic,15,13.67,5166
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,15,13.74,5104
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,30,17.45,7342
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,hilbertcurve,15,14.15,5860
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,honeycomb,15,15.19,6828
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,15,9.07,4052
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,30,9.3,4409
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,15,14.13,4955
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,100,37.53,11684
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,stars,15,13.6,5155
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,2,triangles,15,13.83,5302
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,3,grid,15,16.33,5601
+bracket,Creality Ender-3,PrusaSlicer 2.7.2,4,grid,15,19.2,6401
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,0,8.87,1455
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,5,11.12,1570
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,10,11.97,1606
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,15,13.8,1697
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,20,14.74,1740
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,25,16.71,1874
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,30,17.43,1935
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,40,20.27,2198
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,50,23.11,2449
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,60,25.78,2723
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,80,31.27,3288
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,3dhoneycomb,15,13.96,2177
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,adaptivecubic,15,12.71,1675
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,concentric,15,15.3,1601
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,cubic,15,13.85,1767
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,15,14.11,2027
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,30,17.7,3059
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,hilbertcurve,15,14.43,2117
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,honeycomb,15,15.28,2337
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,15,9.31,1574
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,30,9.56,1699
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,15,14.37,1723
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,100,37.21,3896
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,stars,15,13.76,1779
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,triangles,15,13.93,1795
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,3,grid,15,16.61,1802
+bracket,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,4,grid,15,19.22,1894
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,0,6.6,4385
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,5,8.52,5792
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,10,9.47,6087
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,15,10.87,6695
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,20,11.97,6966
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,25,13.26,7472
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,30,14.39,7781
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,40,16.73,8445
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,50,18.94,8759
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,60,21.16,9155
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,80,25.64,9879
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,3dhoneycomb,15,12.02,6935
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,adaptivecubic,15,9.85,6290
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,concentric,15,11.04,6993
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,cubic,15,10.79,6669
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,15,10.68,6654
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,30,14.08,8146
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,hilbertcurve,15,10.95,6838
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,honeycomb,15,11.78,7182
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,15,7.39,5118
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,30,7.64,5305
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,15,10.66,6552
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,100,30.16,10102
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,stars,15,10.47,6484
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,2,triangles,15,10.52,6442
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,3,grid,15,12.53,7255
+chess-pawn,Creality Ender-3,PrusaSlicer 2.7.2,4,grid,15,14.13,7775
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,0,6.78,2928
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,5,8.48,3269
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,10,9.58,3274
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,15,11.0,3289
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,20,12.09,3321
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,25,13.29,3384
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,30,14.47,3403
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,40,16.79,3518
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,50,18.95,3619
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,60,21.11,3693
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,80,25.56,3953
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,3dhoneycomb,15,11.27,3425
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,adaptivecubic,15,9.94,3281
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,concentric,15,11.19,3379
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,cubic,15,10.92,3303
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,15,10.76,3340
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,30,14.11,3785
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,hilbertcurve,15,11.06,3363
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,honeycomb,15,11.85,3434
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,15,7.53,3083
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,30,7.78,3193
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,15,10.79,3269
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,100,29.97,3938
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,stars,15,10.6,3288
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,triangles,15,10.64,3298
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,3,grid,15,12.72,3311
+chess-pawn,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,4,grid,15,14.33,3341
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,0,36.05,12737
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,5,40.69,14374
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,10,43.23,15389
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,15,45.55,16310
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,20,48.14,17061
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,25,51.36,18618
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,30,53.65,19167
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,40,58.9,21078
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,50,64.67,23279
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,60,70.14,24915
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,80,80.77,27830
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,3dhoneycomb,15,48.96,18591
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,adaptivecubic,15,43.47,15628
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,concentric,15,46.08,15658
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,cubic,15,45.66,17173
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,15,45.36,16768
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,30,53.86,22541
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,hilbertcurve,15,46.43,18604
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,honeycomb,15,48.25,19867
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,15,39.09,16085
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,30,41.67,18968
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,15,46.66,16203
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,100,92.2,30239
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,stars,15,45.5,17237
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,2,triangles,15,45.93,17313
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,3,grid,15,51.74,18061
+earring-stand-base,Creality Ender-3,PrusaSlicer 2.7.2,4,grid,15,58.12,19680
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,0,36.91,4721
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,5,40.88,5437
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,10,43.89,5739
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,15,45.95,6017
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,20,48.49,6393
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,25,51.87,6852
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,30,54.03,7078
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,40,59.53,7781
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,50,64.69,8492
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,60,70.28,9199
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,80,80.64,10235
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,3dhoneycomb,15,47.43,7333
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,adaptivecubic,15,44.16,5808
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,concentric,15,47.05,6083
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,cubic,15,46.21,6316
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,15,46.32,6773
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,30,53.85,9632
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,hilbertcurve,15,47.06,7177
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,honeycomb,15,48.68,7537
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,15,39.09,6023
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,30,41.57,7398
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,15,47.21,6035
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,100,91.53,10900
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,stars,15,45.73,6210
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,triangles,15,46.46,6391
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,3,grid,15,52.3,6924
+earring-stand-base,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,4,grid,15,59.17,7870
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,0,6.07,2150
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,5,6.98,2440
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,10,7.52,2653
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,15,8.05,2849
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,20,8.68,3074
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,25,9.29,3236
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,30,9.92,3499
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,40,11.12,3796
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,50,12.3,4105
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,60,13.47,4446
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,80,15.88,5122
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,3dhoneycomb,15,8.8,3424
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,adaptivecubic,15,7.49,2644
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,concentric,15,8.1,2758
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,cubic,15,7.99,2847
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,15,8.03,2985
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,30,9.75,4090
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,hilbertcurve,15,8.1,3146
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,honeycomb,15,8.57,3457
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,15,7.0,3120
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,30,7.46,3731
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,15,8.06,2754
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,100,18.23,5289
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,stars,15,7.96,2825
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,2,triangles,15,8.1,2922
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,3,grid,15,8.85,3043
+page-holder,Creality Ender-3,PrusaSlicer 2.7.2,4,grid,15,9.61,3173
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,0,6.12,786
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,5,7.02,864
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,10,7.56,909
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,15,8.11,968
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,20,8.73,1052
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,25,9.32,1108
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,30,9.92,1189
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,40,11.14,1340
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,50,12.3,1432
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,60,13.47,1549
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,80,15.82,1781
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,3dhoneycomb,15,8.33,1267
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,adaptivecubic,15,7.61,916
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,concentric,15,8.2,945
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,cubic,15,8.03,968
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,15,8.06,1155
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,30,9.78,1724
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,hilbertcurve,15,8.13,1128
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,honeycomb,15,8.65,1270
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,15,6.93,1121
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,30,7.37,1449
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,15,8.13,932
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,100,18.11,1736
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,stars,15,8.0,971
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,triangles,15,8.14,990
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,3,grid,15,8.8,975
+page-holder,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,4,grid,15,9.62,1050
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,0,46.01,17550
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,5,54.23,20625
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,10,57.33,21837
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,15,60.29,23044
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,20,63.72,24344
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,25,67.51,25829
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,30,70.97,27203
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,40,78.12,29644
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,50,85.23,31957
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,60,92.3,34242
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,80,106.63,39331
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,3dhoneycomb,15,64.77,25758
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,adaptivecubic,15,58.14,23836
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,concentric,15,63.53,22193
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,cubic,15,61.17,25458
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,15,61.27,23749
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,30,71.27,29705
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,hilbertcurve,15,63.0,27417
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,honeycomb,15,64.76,29070
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,15,47.68,19445
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,30,49.05,20829
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,15,63.03,23733
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,100,123.6,45452
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,stars,15,60.51,25340
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,triangles,15,61.9,25892
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,3,grid,15,72.99,26527
+phone-stand,Creality Ender-3,PrusaSlicer 2.7.2,4,grid,15,85.75,29947
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,0,47.39,6457
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,5,53.79,7293
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,10,58.67,7457
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,15,61.36,7840
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,20,64.7,8256
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,25,67.83,8600
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,30,71.59,9085
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,40,78.27,9925
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,50,85.23,10733
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,60,92.32,11640
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,80,105.95,13315
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,3dhoneycomb,15,62.47,9086
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,adaptivecubic,15,59.18,7949
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,concentric,15,65.19,7249
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,cubic,15,61.87,8421
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,15,62.2,8587
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,30,72.03,11554
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,hilbertcurve,15,63.76,9327
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,honeycomb,15,65.5,9854
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,15,49.14,7104
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,30,50.48,7835
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,15,64.14,7932
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,100,122.43,15677
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,stars,15,61.32,8404
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,triangles,15,62.62,8543
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,3,grid,15,74.47,8458
+phone-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,4,grid,15,87.52,9059
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,0,17.18,6306
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,5,22.43,7891
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,10,26.08,8932
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,15,29.37,9833
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,20,32.9,10910
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,25,36.66,12001
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,30,40.48,13477
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,40,47.6,15047
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,50,54.91,17063
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,60,61.79,18525
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,80,75.91,22179
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,3dhoneycomb,15,33.15,13049
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,adaptivecubic,15,26.57,9171
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,concentric,15,29.91,10236
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,cubic,15,29.39,10228
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,15,29.55,10999
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,30,39.89,17650
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,hilbertcurve,15,30.2,12514
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,honeycomb,15,32.98,14150
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,15,20.15,8750
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,30,21.08,10146
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,15,30.2,9870
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,100,90.79,25620
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,stars,15,29.24,10046
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,2,triangles,15,29.74,10536
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,3,grid,15,33.66,11033
+photo-stand,Creality Ender-3,PrusaSlicer 2.7.2,4,grid,15,37.9,12286
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,0,17.76,2667
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,5,22.39,3254
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,10,26.4,3616
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,15,29.81,3888
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,20,33.19,4184
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,25,36.8,4632
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,30,40.39,4849
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,40,47.77,5636
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,50,54.91,6343
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,60,61.83,7039
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,80,75.83,7994
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,3dhoneycomb,15,31.13,5729
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,adaptivecubic,15,26.88,3662
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,concentric,15,30.52,4532
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,cubic,15,29.84,4056
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,15,29.43,5059
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,30,40.01,8540
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,hilbertcurve,15,30.34,5102
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,honeycomb,15,33.21,5832
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,15,20.07,3632
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,30,21.21,4298
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,15,30.66,3989
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,100,90.37,8943
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,stars,15,29.58,3871
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,triangles,15,30.06,4183
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,3,grid,15,34.26,4699
+photo-stand,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,4,grid,15,38.3,5552
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,0,8.28,5878
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,5,11.0,7890
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,10,13.24,8697
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,15,14.92,8772
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,20,16.75,8949
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,25,18.4,9079
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,30,20.23,9343
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,40,23.64,9857
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,50,27.02,10392
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,60,30.38,11049
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,grid,80,37.08,12797
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,3dhoneycomb,15,16.87,9240
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,adaptivecubic,15,13.33,8755
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,concentric,15,15.23,8927
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,cubic,15,14.65,8821
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,15,14.75,8876
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,gyroid,30,19.84,10021
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,hilbertcurve,15,15.09,8993
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,honeycomb,15,16.33,9308
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,15,8.6,6144
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,lightning,30,8.77,6270
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,15,15.01,8770
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,rectilinear,100,44.04,13827
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,stars,15,14.52,8807
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,2,triangles,15,14.95,8911
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,3,grid,15,17.99,8922
+twist-fidget-rod,Creality Ender-3,PrusaSlicer 2.7.2,4,grid,15,22.58,9842
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,0,8.63,3372
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,5,10.64,3544
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,10,13.25,3649
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,15,15.19,3641
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,20,16.83,3818
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,25,18.52,3849
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,30,20.26,4038
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,40,23.67,4291
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,50,27.0,4519
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,60,30.3,4784
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,grid,80,36.96,5299
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,3dhoneycomb,15,15.72,3988
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,adaptivecubic,15,13.54,3647
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,concentric,15,15.49,3740
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,cubic,15,14.93,3670
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,15,14.94,3740
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,gyroid,30,19.94,4800
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,hilbertcurve,15,15.19,3812
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,honeycomb,15,16.46,4012
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,15,8.82,3426
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,lightning,30,9.01,3482
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,15,15.17,3653
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,rectilinear,100,43.78,5398
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,stars,15,14.71,3678
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,2,triangles,15,15.08,3754
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,3,grid,15,18.24,3799
+twist-fidget-rod,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,4,grid,15,22.73,4473

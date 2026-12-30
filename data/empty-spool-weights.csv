@@ -1,0 +1,41 @@
+brand,spool,filament_on_spool_g,empty_spool_g,tolerance_g,spool_material,source_type,source_url,checked
+3D-Fuel,2023 to 2025,1000,225,,plastic,maker,https://support.3dfuel.com/hc/en-us/articles/360043291073-How-much-does-a-spool-weigh,2026-12-29
+3D-Fuel,"diamond sides, since Nov 2025",1000,230,,plastic,maker,https://support.3dfuel.com/hc/en-us/articles/360043291073-How-much-does-a-spool-weigh,2026-12-29
+3D-Fuel,"spoked sides, since Nov 2025",1000,155,,plastic,maker,https://support.3dfuel.com/hc/en-us/articles/360043291073-How-much-does-a-spool-weigh,2026-12-29
+Anycubic,cardboard,1000,125,,cardboard,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Anycubic,plastic,1000,127,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Bambu Lab,reusable spool,1000,250,,plastic,maker,https://us.store.bambulab.com/products/bambu-reusable-spool,2026-12-29
+CC3D,plastic,1000,180,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+colorFabb,cardboard,750,152,,cardboard,maker,https://support.colorfabb.com/hc/en-150/articles/6647992302609-How-much-does-a-cardboard-spool-weight,2026-12-29
+Creality,cardboard,1000,120,,cardboard,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Creality,plastic,1000,188,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Das Filament,type not given,1000,214,,,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Deeplee,cardboard,1000,140,,cardboard,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Deeplee,plastic,1000,113,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Devil Design,type not given,1000,260,,,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+ELEGOO,cardboard,1000,154,10,cardboard,maker,https://www.elegoo.com/en-gb/products/pla-pro-filament-1-75mm-colored-1kg,2026-12-29
+Eryone,type not given,1000,187,,,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+eSUN,cardboard,1000,170,,cardboard,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+eSUN,plastic,1000,167,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+eSUN,silk PLA spool,1000,240,,,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Extrudr,plastic,1000,260,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Fillamentum,type not given,750,230,,,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+GEEETECH,plastic,1000,180,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Hatchbox,plastic,1000,251,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Inland,type not given,1000,150,,,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Inslogic,type not given,1000,232,,,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+JAYO,cardboard,1100,120,,cardboard,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+JAYO,plastic,1100,200,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Kingroon,plastic,1000,142,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Overture,cardboard,1000,155,,cardboard,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Polymaker,cardboard,1000,140,7,cardboard,maker,https://wiki.polymaker.com/polymaker-products/about-polymaker/polymaker-faq,2026-12-29
+Polymaker,cardboard,3000,425,21,cardboard,maker,https://wiki.polymaker.com/polymaker-products/about-polymaker/polymaker-faq,2026-12-29
+Printed Solid,plastic,1000,297,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Protopasta,cardboard,1000,75,,cardboard,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Prusament,older plastic spool,1000,193,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Prusament,plastic spool with NFC tag,1000,278,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Rosa3D,plastic,1000,250,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Snapmaker,type not given,1000,154,,,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29
+Spectrum,cardboard,1000,180,,cardboard,maker,https://spectrumfilaments.com/en/spool-dimensions/,2026-12-29
+Spectrum,transparent plastic,1000,260,,plastic,maker,https://spectrumfilaments.com/en/spool-dimensions/,2026-12-29
+SUNLU,plastic,1000,189,,plastic,SpoolmanDB,https://github.com/Donkie/SpoolmanDB,2026-12-29

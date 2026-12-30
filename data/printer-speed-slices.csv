@@ -1,0 +1,374 @@
+model,volume_cm3,height_mm,printer,slicer,layer_height_mm,infill_percent,walls,filament_g,print_time_s
+"100 mm flat plate, 3 mm thick",30.0,3.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,23.38,1941
+"100 mm flat plate, 3 mm thick",30.0,3.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,23.41,1854
+"100 mm flat plate, 3 mm thick",30.0,3.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,31.38,7476
+"100 mm flat plate, 3 mm thick",30.0,3.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,26.02,7918
+"100 mm flat plate, 3 mm thick",30.0,3.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,21.31,6591
+"100 mm flat plate, 3 mm thick",30.0,3.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,23.33,2484
+"100 mm flat plate, 3 mm thick",30.0,3.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,19.31,1311
+"100 mm flat plate, 3 mm thick",30.0,3.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,21.31,7034
+"100 mm flat plate, 3 mm thick",30.0,3.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,26.1,2390
+20 mm cube,8.0,20.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,3.61,1161
+20 mm cube,8.0,20.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,3.72,1197
+20 mm cube,8.0,20.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,3.64,879
+20 mm cube,8.0,20.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,3.93,1439
+20 mm cube,8.0,20.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,3.83,2238
+20 mm cube,8.0,20.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,3.53,1485
+20 mm cube,8.0,20.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,3.64,1015
+20 mm cube,8.0,20.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,3.42,865
+20 mm cube,8.0,20.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,3.53,1836
+20 mm cube,8.0,20.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,3.85,907
+3DBenchy,15.6,48.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,11.24,2957
+3DBenchy,15.6,48.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,11.29,3171
+3DBenchy,15.6,48.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,11.19,2155
+3DBenchy,15.6,48.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,12.8,2279
+3DBenchy,15.6,48.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,14.19,2509
+3DBenchy,15.6,48.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,11.8,1833
+3DBenchy,15.6,48.0,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,11.33,8076
+3DBenchy,15.6,48.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,12.55,5591
+3DBenchy,15.6,48.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,14.0,6439
+3DBenchy,15.6,48.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,15.05,6643
+3DBenchy,15.6,48.0,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,13.38,4574
+3DBenchy,15.6,48.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,12.03,6068
+3DBenchy,15.6,48.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,10.78,5662
+3DBenchy,15.6,48.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,11.04,5321
+3DBenchy,15.6,48.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,11.35,3502
+3DBenchy,15.6,48.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,13.02,4118
+3DBenchy,15.6,48.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,14.33,4144
+3DBenchy,15.6,48.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,11.82,2877
+3DBenchy,15.6,48.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,10.5,2233
+3DBenchy,15.6,48.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,10.7,7061
+3DBenchy,15.6,48.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,12.12,2534
+3DBenchy at 150%,52.5,72.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,29.75,5621
+3DBenchy at 150%,52.5,72.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,30.12,6364
+3DBenchy at 150%,52.5,72.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,29.58,4204
+3DBenchy at 150%,52.5,72.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,37.16,4627
+3DBenchy at 150%,52.5,72.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,43.18,5980
+3DBenchy at 150%,52.5,72.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,31.35,3664
+3DBenchy at 150%,52.5,72.0,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,29.93,19665
+3DBenchy at 150%,52.5,72.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,33.16,13719
+3DBenchy at 150%,52.5,72.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,40.47,16800
+3DBenchy at 150%,52.5,72.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,45.66,19269
+3DBenchy at 150%,52.5,72.0,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,35.72,11107
+3DBenchy at 150%,52.5,72.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,31.13,13713
+3DBenchy at 150%,52.5,72.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,28.22,13271
+3DBenchy at 150%,52.5,72.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,29.18,11890
+3DBenchy at 150%,52.5,72.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,29.43,7664
+3DBenchy at 150%,52.5,72.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,37.71,9761
+3DBenchy at 150%,52.5,72.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,43.26,10775
+3DBenchy at 150%,52.5,72.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,31.07,6343
+3DBenchy at 150%,52.5,72.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,27.76,4326
+3DBenchy at 150%,52.5,72.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,28.67,16928
+3DBenchy at 150%,52.5,72.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,31.38,5319
+3DBenchy at 250%,243.0,120.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,100.49,14183
+3DBenchy at 250%,243.0,120.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,99.99,11075
+3DBenchy at 250%,243.0,120.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,111.65,41110
+3DBenchy at 250%,243.0,120.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,105.44,40040
+3DBenchy at 250%,243.0,120.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,96.71,40102
+3DBenchy at 250%,243.0,120.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,100.72,21758
+3DBenchy at 250%,243.0,120.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,95.06,11157
+3DBenchy at 250%,243.0,120.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,96.11,49508
+3DBenchy at 250%,243.0,120.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,105.79,13692
+80 mm cube,512.0,80.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,126.73,13134
+80 mm cube,512.0,80.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,128.4,16112
+80 mm cube,512.0,80.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,126.75,10428
+80 mm cube,512.0,80.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,147.58,11171
+80 mm cube,512.0,80.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,320.42,29833
+80 mm cube,512.0,80.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,128.67,8660
+80 mm cube,512.0,80.0,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,129.54,61433
+80 mm cube,512.0,80.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,132.8,39290
+80 mm cube,512.0,80.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,153.39,44610
+80 mm cube,512.0,80.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,324.8,103274
+80 mm cube,512.0,80.0,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,136.76,30473
+80 mm cube,512.0,80.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,133.62,34858
+80 mm cube,512.0,80.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,125.17,41609
+80 mm cube,512.0,80.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,127.85,30312
+80 mm cube,512.0,80.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,126.86,19448
+80 mm cube,512.0,80.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,147.73,21775
+80 mm cube,512.0,80.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,320.62,52666
+80 mm cube,512.0,80.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,128.78,15581
+80 mm cube,512.0,80.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,124.28,9599
+80 mm cube,512.0,80.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,125.2,50798
+80 mm cube,512.0,80.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,132.94,9613
+80 mm vase,29.8,80.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,28.67,4371
+80 mm vase,29.8,80.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,28.69,3211
+80 mm vase,29.8,80.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,31.84,9848
+80 mm vase,29.8,80.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,30.87,11854
+80 mm vase,29.8,80.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,28.33,11396
+80 mm vase,29.8,80.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,28.93,5474
+80 mm vase,29.8,80.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,28.17,3784
+80 mm vase,29.8,80.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,28.35,13079
+80 mm vase,29.8,80.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,31.62,4454
+Prusa electronics box,41.7,38.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,38.04,6426
+Prusa electronics box,41.7,38.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,38.01,5446
+Prusa electronics box,41.7,38.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,40.38,17160
+Prusa electronics box,41.7,38.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,40.02,18499
+Prusa electronics box,41.7,38.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,36.72,17561
+Prusa electronics box,41.7,38.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,37.68,9898
+Prusa electronics box,41.7,38.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,35.95,5089
+Prusa electronics box,41.7,38.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,37.52,22589
+Prusa electronics box,41.7,38.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,39.94,6445
+Prusa electronics box door,21.2,16.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,22.83,3421
+Prusa electronics box door,21.2,16.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,22.85,3956
+Prusa electronics box door,21.2,16.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,22.81,2982
+Prusa electronics box door,21.2,16.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,23.88,3068
+Prusa electronics box door,21.2,16.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,23.92,3152
+Prusa electronics box door,21.2,16.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,23.02,2567
+Prusa electronics box door,21.2,16.0,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,22.91,12621
+Prusa electronics box door,21.2,16.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,24.07,8813
+Prusa electronics box door,21.2,16.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,24.79,9390
+Prusa electronics box door,21.2,16.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,24.91,9340
+Prusa electronics box door,21.2,16.0,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,24.56,7010
+Prusa electronics box door,21.2,16.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,24.36,10100
+Prusa electronics box door,21.2,16.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,22.33,9631
+Prusa electronics box door,21.2,16.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,22.52,7484
+Prusa electronics box door,21.2,16.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,22.86,5039
+Prusa electronics box door,21.2,16.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,24.02,5819
+Prusa electronics box door,21.2,16.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,24.15,5411
+Prusa electronics box door,21.2,16.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,22.29,4122
+Prusa electronics box door,21.2,16.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,21.86,2565
+Prusa electronics box door,21.2,16.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,22.48,12018
+Prusa electronics box door,21.2,16.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,23.86,3177
+Prusa extruder body,28.6,20.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,19.33,3888
+Prusa extruder body,28.6,20.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,19.66,4837
+Prusa extruder body,28.6,20.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,19.38,3253
+Prusa extruder body,28.6,20.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,24.91,3863
+Prusa extruder body,28.6,20.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,25.52,4146
+Prusa extruder body,28.6,20.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,20.31,2744
+Prusa extruder body,28.6,20.0,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,19.73,14991
+Prusa extruder body,28.6,20.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,21.54,10225
+Prusa extruder body,28.6,20.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,26.68,12541
+Prusa extruder body,28.6,20.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,27.1,12977
+Prusa extruder body,28.6,20.0,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,23.28,8217
+Prusa extruder body,28.6,20.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,20.28,10433
+Prusa extruder body,28.6,20.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,18.52,9882
+Prusa extruder body,28.6,20.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,19.17,9357
+Prusa extruder body,28.6,20.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,19.16,5911
+Prusa extruder body,28.6,20.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,24.7,7495
+Prusa extruder body,28.6,20.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,25.55,7530
+Prusa extruder body,28.6,20.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,20.14,4707
+Prusa extruder body,28.6,20.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,18.11,3122
+Prusa extruder body,28.6,20.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,18.84,12901
+Prusa extruder body,28.6,20.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,20.33,4063
+Prusa LCD cover,44.5,26.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,37.68,4860
+Prusa LCD cover,44.5,26.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,37.27,4086
+Prusa LCD cover,44.5,26.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,40.66,14080
+Prusa LCD cover,44.5,26.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,40.39,16074
+Prusa LCD cover,44.5,26.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,36.72,15630
+Prusa LCD cover,44.5,26.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,38.12,7826
+Prusa LCD cover,44.5,26.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,35.29,3689
+Prusa LCD cover,44.5,26.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,36.1,18749
+Prusa LCD cover,44.5,26.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,40.23,4897
+Prusa LCD knob,2.3,8.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,2.25,808
+Prusa LCD knob,2.3,8.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,2.28,678
+Prusa LCD knob,2.3,8.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,2.42,1136
+Prusa LCD knob,2.3,8.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,2.37,1233
+Prusa LCD knob,2.3,8.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,2.19,1190
+Prusa LCD knob,2.3,8.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,2.25,677
+Prusa LCD knob,2.3,8.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,2.12,426
+Prusa LCD knob,2.3,8.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,2.19,1511
+Prusa LCD knob,2.3,8.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,2.37,490
+Prusa LCD supports,26.4,20.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,15.72,2688
+Prusa LCD supports,26.4,20.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,15.73,2193
+Prusa LCD supports,26.4,20.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,17.77,6642
+Prusa LCD supports,26.4,20.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,16.57,7223
+Prusa LCD supports,26.4,20.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,15.11,6641
+Prusa LCD supports,26.4,20.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,15.72,3766
+Prusa LCD supports,26.4,20.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,14.74,2001
+Prusa LCD supports,26.4,20.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,15.11,8268
+Prusa LCD supports,26.4,20.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,16.72,2556
+Prusa MK3 power supply cover,71.7,61.5,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,61.92,7950
+Prusa MK3 power supply cover,71.7,61.5,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,63.49,9825
+Prusa MK3 power supply cover,71.7,61.5,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,61.79,6456
+Prusa MK3 power supply cover,71.7,61.5,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,77.37,7317
+Prusa MK3 power supply cover,71.7,61.5,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,72.48,8676
+Prusa MK3 power supply cover,71.7,61.5,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,61.64,5181
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,64.17,36492
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,64.97,23602
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,79.69,29386
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,75.52,31114
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,63.62,17657
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,63.04,26086
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,59.99,25900
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,62.17,20693
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,61.52,12991
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,77.65,16747
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,72.92,17162
+Prusa MK3 power supply cover,71.7,61.5,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,61.27,9958
+Prusa MK3 power supply cover,71.7,61.5,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,59.41,6215
+Prusa MK3 power supply cover,71.7,61.5,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,60.37,31295
+Prusa MK3 power supply cover,71.7,61.5,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,63.47,8089
+Prusa Pi Zero frame,2.5,6.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,2.71,989
+Prusa Pi Zero frame,2.5,6.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,2.73,865
+Prusa Pi Zero frame,2.5,6.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,2.98,1519
+Prusa Pi Zero frame,2.5,6.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,2.82,1506
+Prusa Pi Zero frame,2.5,6.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,2.61,1489
+Prusa Pi Zero frame,2.5,6.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,2.7,898
+Prusa Pi Zero frame,2.5,6.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,2.42,489
+Prusa Pi Zero frame,2.5,6.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,2.65,2010
+Prusa Pi Zero frame,2.5,6.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,2.78,616
+Prusa sensor cover,2.6,4.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,2.42,740
+Prusa sensor cover,2.6,4.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,2.44,653
+Prusa sensor cover,2.6,4.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,2.77,1104
+Prusa sensor cover,2.6,4.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,2.6,1141
+Prusa sensor cover,2.6,4.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,2.3,1059
+Prusa sensor cover,2.6,4.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,2.46,596
+Prusa sensor cover,2.6,4.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,2.14,302
+Prusa sensor cover,2.6,4.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,2.28,1377
+Prusa sensor cover,2.6,4.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,2.57,416
+Prusa spool holder,105.6,120.6,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,49.64,8400
+Prusa spool holder,105.6,120.6,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,50.56,9418
+Prusa spool holder,105.6,120.6,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,49.71,6189
+Prusa spool holder,105.6,120.6,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,70.19,7078
+Prusa spool holder,105.6,120.6,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,81.15,10013
+Prusa spool holder,105.6,120.6,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,49.61,4872
+Prusa spool holder,105.6,120.6,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,51.55,30309
+Prusa spool holder,105.6,120.6,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,53.04,19857
+Prusa spool holder,105.6,120.6,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,72.49,25078
+Prusa spool holder,105.6,120.6,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,83.78,33169
+Prusa spool holder,105.6,120.6,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,54.29,15211
+Prusa spool holder,105.6,120.6,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,50.41,22963
+Prusa spool holder,105.6,120.6,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,48.55,20790
+Prusa spool holder,105.6,120.6,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,50.2,18699
+Prusa spool holder,105.6,120.6,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,49.6,11781
+Prusa spool holder,105.6,120.6,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,69.58,14156
+Prusa spool holder,105.6,120.6,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,81.33,18460
+Prusa spool holder,105.6,120.6,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,49.66,8924
+Prusa spool holder,105.6,120.6,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,48.26,7372
+Prusa spool holder,105.6,120.6,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,48.55,25778
+Prusa spool holder,105.6,120.6,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,51.64,8337
+Prusa X carriage,33.7,15.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,22.47,4182
+Prusa X carriage,33.7,15.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,22.77,5348
+Prusa X carriage,33.7,15.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,22.34,3554
+Prusa X carriage,33.7,15.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,27.9,4206
+Prusa X carriage,33.7,15.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,29.72,4583
+Prusa X carriage,33.7,15.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,23.57,3003
+Prusa X carriage,33.7,15.0,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,23.05,16364
+Prusa X carriage,33.7,15.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,25.35,11387
+Prusa X carriage,33.7,15.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,30.27,13445
+Prusa X carriage,33.7,15.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,31.75,14455
+Prusa X carriage,33.7,15.0,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,27.62,9137
+Prusa X carriage,33.7,15.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,23.76,11376
+Prusa X carriage,33.7,15.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,21.51,10871
+Prusa X carriage,33.7,15.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,22.46,10024
+Prusa X carriage,33.7,15.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,22.53,6383
+Prusa X carriage,33.7,15.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,27.89,8076
+Prusa X carriage,33.7,15.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,29.94,8196
+Prusa X carriage,33.7,15.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,23.7,5134
+Prusa X carriage,33.7,15.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,21.09,3217
+Prusa X carriage,33.7,15.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,21.56,13844
+Prusa X carriage,33.7,15.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,23.75,4149
+Prusa X end idler,34.6,58.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,22.94,4241
+Prusa X end idler,34.6,58.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,22.97,3164
+Prusa X end idler,34.6,58.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,24.86,10072
+Prusa X end idler,34.6,58.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,23.55,10246
+Prusa X end idler,34.6,58.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,22.39,10451
+Prusa X end idler,34.6,58.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,22.94,5708
+Prusa X end idler,34.6,58.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,22.23,3408
+Prusa X end idler,34.6,58.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,22.38,12767
+Prusa X end idler,34.6,58.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,23.97,3929
+Prusa Y belt idler,11.1,25.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,8.37,2143
+Prusa Y belt idler,11.1,25.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,8.65,2467
+Prusa Y belt idler,11.1,25.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,8.4,1675
+Prusa Y belt idler,11.1,25.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,10.47,1947
+Prusa Y belt idler,11.1,25.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,10.5,1980
+Prusa Y belt idler,11.1,25.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,8.55,1386
+Prusa Y belt idler,11.1,25.0,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,8.65,9101
+Prusa Y belt idler,11.1,25.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,8.97,5811
+Prusa Y belt idler,11.1,25.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,11.13,7137
+Prusa Y belt idler,11.1,25.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,11.04,6979
+Prusa Y belt idler,11.1,25.0,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,9.21,3863
+Prusa Y belt idler,11.1,25.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,8.61,4866
+Prusa Y belt idler,11.1,25.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,8.01,5039
+Prusa Y belt idler,11.1,25.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,8.48,6113
+Prusa Y belt idler,11.1,25.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,8.17,3130
+Prusa Y belt idler,11.1,25.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,10.49,3976
+Prusa Y belt idler,11.1,25.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,10.46,3786
+Prusa Y belt idler,11.1,25.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,8.37,2351
+Prusa Y belt idler,11.1,25.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,7.83,1680
+Prusa Y belt idler,11.1,25.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,8.17,6475
+Prusa Y belt idler,11.1,25.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,8.7,2034
+Prusa Y motor holder,11.4,19.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,8.45,2080
+Prusa Y motor holder,11.4,19.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,8.48,1700
+Prusa Y motor holder,11.4,19.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,9.27,5648
+Prusa Y motor holder,11.4,19.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,8.95,4537
+Prusa Y motor holder,11.4,19.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,8.27,4917
+Prusa Y motor holder,11.4,19.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,8.49,3098
+Prusa Y motor holder,11.4,19.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,8.12,1556
+Prusa Y motor holder,11.4,19.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,8.3,6279
+Prusa Y motor holder,11.4,19.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,8.96,1860
+Prusa Z axis bottom,47.6,36.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,26.46,4263
+Prusa Z axis bottom,47.6,36.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,26.48,3427
+Prusa Z axis bottom,47.6,36.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,29.88,11581
+Prusa Z axis bottom,47.6,36.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,27.74,11860
+Prusa Z axis bottom,47.6,36.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,25.41,11287
+Prusa Z axis bottom,47.6,36.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,26.46,6212
+Prusa Z axis bottom,47.6,36.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,24.83,3362
+Prusa Z axis bottom,47.6,36.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,25.46,14259
+Prusa Z axis bottom,47.6,36.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,27.85,4267
+Prusa Z axis top,15.3,16.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,11.8,2268
+Prusa Z axis top,15.3,16.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,11.82,1887
+Prusa Z axis top,15.3,16.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,12.83,5533
+Prusa Z axis top,15.3,16.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,12.38,5742
+Prusa Z axis top,15.3,16.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,11.57,5671
+Prusa Z axis top,15.3,16.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,11.85,3120
+Prusa Z axis top,15.3,16.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,11.41,1636
+Prusa Z axis top,15.3,16.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,11.62,7234
+Prusa Z axis top,15.3,16.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,12.48,2068
+Prusa Z screw cover,0.4,5.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,0.53,550
+Prusa Z screw cover,0.4,5.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,0.56,486
+Prusa Z screw cover,0.4,5.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,0.56,315
+Prusa Z screw cover,0.4,5.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,0.57,428
+Prusa Z screw cover,0.4,5.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,0.51,309
+Prusa Z screw cover,0.4,5.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,0.56,255
+Prusa Z screw cover,0.4,5.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,0.44,187
+Prusa Z screw cover,0.4,5.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,0.51,377
+Prusa Z screw cover,0.4,5.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,0.57,213
+Voron door handle,6.6,10.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,6.11,1272
+Voron door handle,6.6,10.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,6.12,1073
+Voron door handle,6.6,10.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,6.5,2695
+Voron door handle,6.6,10.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,6.49,2916
+Voron door handle,6.6,10.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,5.93,2832
+Voron door handle,6.6,10.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,6.12,1575
+Voron door handle,6.6,10.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,5.84,810
+Voron door handle,6.6,10.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,5.93,3485
+Voron door handle,6.6,10.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,6.53,1024
+Voron drive frame,36.1,27.5,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,18.33,3159
+Voron drive frame,36.1,27.5,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,18.35,2530
+Voron drive frame,36.1,27.5,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,20.38,8239
+Voron drive frame,36.1,27.5,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,18.82,7991
+Voron drive frame,36.1,27.5,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,17.76,8107
+Voron drive frame,36.1,27.5,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,18.29,4592
+Voron drive frame,36.1,27.5,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,17.35,2514
+Voron drive frame,36.1,27.5,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,17.81,10466
+Voron drive frame,36.1,27.5,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,19.19,3020
+Voron side skirt panel,10.3,12.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,10.2,2181
+Voron side skirt panel,10.3,12.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.12,15,2,10.47,2625
+Voron side skirt panel,10.3,12.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,10.24,1835
+Voron side skirt panel,10.3,12.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,4,11.67,2058
+Voron side skirt panel,10.3,12.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,50,2,11.06,2014
+Voron side skirt panel,10.3,12.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.28,15,2,10.13,1519
+Voron side skirt panel,10.3,12.0,Creality Ender-3,OrcaSlicer 2.3.1,0.12,15,2,10.65,7129
+Voron side skirt panel,10.3,12.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,10.84,4656
+Voron side skirt panel,10.3,12.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,4,12.01,6142
+Voron side skirt panel,10.3,12.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,50,2,11.57,5193
+Voron side skirt panel,10.3,12.0,Creality Ender-3,OrcaSlicer 2.3.1,0.28,15,2,11.02,3643
+Voron side skirt panel,10.3,12.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,10.64,5171
+Voron side skirt panel,10.3,12.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,9.93,5031
+Voron side skirt panel,10.3,12.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.12,15,2,10.5,4545
+Voron side skirt panel,10.3,12.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,10.36,2932
+Voron side skirt panel,10.3,12.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,4,11.98,4266
+Voron side skirt panel,10.3,12.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,50,2,11.3,3268
+Voron side skirt panel,10.3,12.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.28,15,2,10.13,2319
+Voron side skirt panel,10.3,12.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,10.15,1605
+Voron side skirt panel,10.3,12.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,9.93,6640
+Voron side skirt panel,10.3,12.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,10.61,1738
+Voron spool holder,20.3,15.0,Bambu Lab A1,OrcaSlicer 2.3.1,0.2,15,2,14.29,2394
+Voron spool holder,20.3,15.0,Bambu Lab P1S,OrcaSlicer 2.3.1,0.2,15,2,14.22,1985
+Voron spool holder,20.3,15.0,Creality Ender-3,OrcaSlicer 2.3.1,0.2,15,2,15.98,6197
+Voron spool holder,20.3,15.0,Creality Ender-3,PrusaSlicer 2.7.2,0.2,15,2,14.77,6443
+Voron spool holder,20.3,15.0,Creality Ender-3 V2,OrcaSlicer 2.3.1,0.2,15,2,13.82,6303
+Voron spool holder,20.3,15.0,Creality Ender-3 V3 SE,OrcaSlicer 2.3.1,0.2,15,2,14.26,3419
+Voron spool holder,20.3,15.0,Creality K1,OrcaSlicer 2.3.1,0.2,15,2,13.37,1683
+Voron spool holder,20.3,15.0,ELEGOO Neptune 3 Pro,OrcaSlicer 2.3.1,0.2,15,2,13.79,7806
+Voron spool holder,20.3,15.0,Prusa MK4 Input Shaper,PrusaSlicer 2.7.2,0.2,15,2,14.92,2234
