@@ -1,6 +1,6 @@
 # 3D printing data
 
-Print times, filament weights and empty spool weights for desktop FDM printers, as plain CSV files. There are 805 slices with everything else held constant, so you can see what one change does: another printer, more infill, a different pattern, an extra wall.
+Print times, filament weights and empty spool weights for desktop FDM printers, as plain CSV files. The 805 slices change one thing at a time: another printer, more infill, a different pattern, an extra wall.
 
 Collected by [Extrulo](https://extrulo.com), a site with free 3D printing calculators. Free to use, also commercially, under CC BY 4.0.
 
@@ -89,14 +89,14 @@ Pattern names are PrusaSlicer's own: `stars` is tri-hexagon, `3dhoneycomb` is 3D
 
 ## How it was measured
 
-- Nozzle 0.4 mm, PLA at 1.24 g/cm³, no supports. Speeds are the ones in each printer's own profile.
+- Nozzle 0.4 mm, PLA, no supports, no brim. Speeds, top and bottom layers stay as each printer's own profile sets them, so the filament for one model differs a little between printers.
 - The printer file uses OrcaSlicer 2.3.1, and PrusaSlicer 2.7.2 for the Prusa MK4. Sliced on December 23, 2026. The models are 3DBenchy in three sizes, 17 Prusa printer parts, 4 Voron parts, simple shapes and a small vase.
-- The infill file uses PrusaSlicer 2.7.2 throughout. Finished on December 29, 2026.
+- The infill file uses PrusaSlicer 2.7.2 throughout, with PLA at 1.24 g/cm³. Finished on December 29, 2026. Five of its models are [free Extrulo designs](https://extrulo.com/3d-printing-ideas); the block, bracket and chess pawn are simple shapes made for the study.
 - The spool weights were read on December 29, 2026. We haven't weighed the spools ourselves.
 
 ## Limits
 
-A slicer simulates the print, and a real printer can be slower or faster. Nobody timed these prints or tested how strong the parts are. The printers are compared as they come, with their stock profiles, not at their limit. The model files belong to their designers, so this repository has the results and not the files.
+A slicer simulates the print, and a real printer can be slower or faster. Nobody timed these prints or tested how strong the parts are. The printers are compared as they come, with their stock profiles, not at their limit. The Prusa, Voron and 3DBenchy files belong to their designers, so this repository has the results and not the files.
 
 ## Mistakes and additions
 
